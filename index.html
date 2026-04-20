@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Семинар ИИ</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
+
+body{
+    background: linear-gradient(135deg,#0f2027,#1e3c72,#2a5298);
+    color:white;
+    overflow-x:hidden;
+}
+
+@keyframes fadeUp{
+    from{opacity:0; transform: translateY(40px)}
+    to{opacity:1; transform: translateY(0)}
+}
+
+@keyframes glow{
+    0%{box-shadow:0 0 10px rgba(0,212,255,0.2)}
+    50%{box-shadow:0 0 30px rgba(0,212,255,0.8)}
+    100%{box-shadow:0 0 10px rgba(0,212,255,0.2)}
+}
+
+nav{
+    position:fixed;top:0;width:100%;
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.1);
+    display:flex;justify-content:center;gap:30px;
+    padding:15px;z-index:1000;
+}
+
+nav a{color:white;text-decoration:none;transition:0.3s}
+nav a:hover{color:#00eaff;transform:scale(1.1)}
+
+section{padding:100px 20px;max-width:1200px;margin:auto}
+
+.glass{
+    background: rgba(255,255,255,0.1);
+    border-radius:20px;
+    backdrop-filter: blur(15px);
+    padding:30px;
+    animation: fadeUp 1s ease;
+}
+
+.hero h1{font-size:26px;margin-bottom:20px}
+.hero h2{color:#00eaff;margin-bottom:20px}
+
+.hero img{
+    width:100%;
+    border-radius:15px;
+    transition:0.6s;
+    animation: fadeUp 1.5s ease;
+}
+.hero img:hover{transform:scale(1.07)}
+
+.cards{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background: rgba(255,255,255,0.08);
+    padding:25px;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform: translateY(-10px) scale(1.04);
+    animation: glow 2s infinite;
+}
+
+.card h3{color:#00eaff;margin-bottom:15px}
+.card p{font-size:14px;margin-bottom:8px}
+
+.contacts a{
+    display:inline-block;margin-top:15px;
+    color:#00eaff;text-decoration:none;
+}
+
+body::before{
+    content:"";
+    position:fixed;width:200%;height:200%;
+    background: radial-gradient(circle, rgba(0,234,255,0.2) 1px, transparent 1px);
+    background-size:60px 60px;
+    animation: moveBg 25s linear infinite;
+    z-index:-1;
+}
+
+@keyframes moveBg{
+    from{transform:translate(0,0)}
+    to{transform:translate(-300px,-300px)}
+}
+
+footer{text-align:center;padding:20px;opacity:0.6}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Главная</a>
+<a href="#program">Программа</a>
+<a href="#contacts">Контакты</a>
+</nav>
+
+<section id="home">
+<div class="glass hero">
+<h1>КГУ «Тургусунская средняя школа» отдела образования по району Алтай Управления образования ВКО</h1>
+<h2> Программа семинара: </h2>
+
+
+
+
+<img src="aaaaaa.png" alt="Школа">
+</div>
+</section>
+
+<section id="program">
+<div class="glass">
+<h2>Программа семинара</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Этап 1: Регистрация и уроки</h3>
+
+<p><b>9:00–9:45</b> Регистрация участников(I этаж, фойе), чайный дастархан (столовая)</p>
+
+<p><b>9:45–10:00</b> Открытие семинара, приветствие участников, эмоциональный настрой (I этаж, фойе)</p>
+
+<p><b>10:00–10:10</b> Доклад-презентация<br>
+«Новые образовательные ресурсы в малокомплектной школе: от возможностей к результату»<br>
+Штумм Л.П. (II этаж, актовый зал)
+</p>
+
+<p><b>10:10–11:00</b> Открытые уроки:</p>
+
+<p>Бинарный урок (Английский язык / Биология, 10 класс)<br>
+«Применение биомеханики в робототехнике»<br>
+Исабаева Т.В., Лексина Т.В. (каб. 19)</p>
+
+<p>Алгебра, 9 класс<br>
+«Тождественные преобразования тригонометрических выражений с ИИ»<br>
+Абауева Г.А. (каб. 11)</p>
+
+<p>Биология, 8 класс<br>
+«Экосистемы: водные и наземные»<br>
+Екимова Н.Ф. (каб. 12)</p>
+
+
+
+</div>
+
+<div class="card">
+<h3>Этап 2: Мастер-классы</h3>
+
+<p><b>11:10–11:45</b></p>
+
+<p>Мастер - класс по нетрадиционной технике рисования «Эбру»
+ «Нейро Галактика: Танцующие краски на воде»<br>
+Маутканова А.Г. (каб. 6)</p>
+
+<p>«Искусственный интеллект в языковом пространстве: новые возможности для учителя и ученика»<br>
+Осинина Т.В., Кинаубаева А.К. (каб. 19)</p>
+
+<p>«Нейросети в деле: от идеи до урока»<br>
+Екимова Н.Ф. (каб. 12)</p>
+
+<p>Литературная гостиная: «Мудрость Абая в современном цифровом мире»<br>
+Калекперова А.Т. (каб. 13)</p>
+
+</div>
+
+<div class="card">
+<h3>Этап 3: Завершение</h3>
+
+<p><b>11:45–12:00</b> Подведение итогов, рефлексия (актовый зал)</p>
+
+<p><b>12:00–12:20</b> Музыкальный калейдоскоп (актовый зал)</p>
+
+<p><b>12:30</b> Обед (столовая)</p>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="contacts">
+<div class="glass contacts">
+<h2>Контакты</h2>
+<p>ВКО, район Алтай, с. Тургусун, ул. Достык 17</p>
+
+<p>Номер телефона:  87233524349  </p>
+<a href="https://instagram.com/turgusun_orta_mektebi" target="_blank">Instagram</a>
+</div>
+</section>
+
+<footer>
+© 2026 Тургусунская школа
+</footer>
+
+</body>
+</html>
